@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطعم الطبلية | مشويات على الفحم وأكل بيتي مصري — المعادي</title>
+<meta name="description" content="مطعم الطبلية: مشويات على الفحم، طواجن، أكلات شعبية وحلويات بلدي. منيو كامل بالأسعار، حجز طاولة أونلاين، وتوصيل في المعادي ودار السلام.">
+<meta name="theme-color" content="#0E0B09">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مطعم الطبلية — أكل بيتي على أصوله">
+<meta property="og:description" content="مشويات على الفحم، طواجن على نار هادية، وحلويات بلدي. منيو كامل بالأسعار وحجز طاولة.">
+<meta property="og:locale" content="ar_EG">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0B09'/%3E%3Cpath d='M14 40h36a18 18 0 0 1-36 0z' fill='%23C77B3C'/%3E%3Ccircle cx='32' cy='26' r='7' fill='none' stroke='%23E4A264' stroke-width='3'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ===== أيقونات SVG ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2c1.5 3.5-.6 5.4-2 6.6C8.2 10 6 11.8 6 15a6 6 0 0 0 12 0c0-2.2-1-3.7-2.2-5"/><path d="M12 21a3 3 0 0 0 3-3c0-1.6-1.2-2.5-2-3.6-.8 1.1-2 2-2 3.6a3 3 0 0 0 1 3z"/>
+    </symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 4c0 8-5 12-10 12H5c0-8 5-12 10-12h5z"/><path d="M4 21c1-5 4-8 8-10"/>
+    </symbol>
+    <symbol id="i-bowl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-1.5 1-2 1-3M12 7c0-1.5 1-2 1-3M16 7c0-1.5 1-2 1-3"/>
+    </symbol>
+    <symbol id="i-skewer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21l4-4"/><rect x="6.5" y="6.5" width="5" height="5" rx="1.4" transform="rotate(45 9 9)"/><rect x="11" y="2" width="5" height="5" rx="1.4" transform="rotate(45 13.5 4.5)"/><rect x="12" y="12" width="5" height="5" rx="1.4" transform="rotate(45 14.5 14.5)"/>
+    </symbol>
+    <symbol id="i-pot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 10h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-6z"/><path d="M2 10h20"/><path d="M9 6c0-1 .8-1.4.8-2M14 6c0-1 .8-1.4.8-2"/>
+    </symbol>
+    <symbol id="i-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20h16v-6a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v6z"/><path d="M4 15c2 1.5 4 1.5 6 0s4-1.5 6 0 2 1.5 4 0"/><path d="M12 8V5"/><circle cx="12" cy="3.4" r="1.2"/>
+    </symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 7h12l-1 11a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3L5 7z"/><path d="M8 4c0 1 .8 1.4.8 2.4M12 4c0 1 .8 1.4.8 2.4"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.7 6 6.5.7-4.9 4.4 1.4 6.4L12 16.8 6.3 20.1l1.4-6.4L2.8 9.3l6.5-.7z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 4h4l2 5-2.5 1.6a12 12 0 0 0 5.9 5.9L15 14l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 3 5a1 1 0 0 1 1-1z"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><path d="M12 7v5.5l3.5 2"/>
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.5" y="5" width="17" height="16" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.4-.2-3 .8.8-2.9-.2-.4A8 8 0 0 1 12 4zm-3.3 3.7c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.2.2 1.7 2.7 4.2 3.7 2 .8 2.4.7 2.9.6.4 0 1.4-.5 1.6-1.1.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3l-1.6-.8c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.4-1.7-1.1-.6-.5-1-1.2-1.2-1.4-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.2-.4 0-.2 0-.3-.1-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.3z"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.6"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 6h11v10H2z"/><path d="M13 9h4l4 4v3h-8z"/><circle cx="6" cy="18.5" r="1.8"/><circle cx="17" cy="18.5" r="1.8"/>
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="8" r="3.4"/><path d="M3 20c0-3.3 2.7-5.4 6-5.4s6 2.1 6 5.4"/><path d="M16 5.2a3.4 3.4 0 0 1 0 6.6M17 14.8c2.4.4 4 2.3 4 5.2"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ===== شريط الديمو ===== -->
+<div class="demo-bar" role="note">
+  <span class="tag"><span class="dot"></span> نسخة تجريبية (ديمو)</span>
+  <span>اسم المطعم والأرقام والعنوان والأسعار للعرض فقط، والحجز لا يُرسل فعليًا.</span>
+</div>
+
+<!-- ===== الهيدر ===== -->
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="مطعم الطبلية - الصفحة الرئيسية">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#F0C08A"/><stop offset=".5" stop-color="#C77B3C"/><stop offset="1" stop-color="#8A4E1F"/>
+          </linearGradient>
+        </defs>
+        <circle cx="32" cy="32" r="30" fill="none" stroke="url(#lg)" stroke-width="1.4" opacity=".7"/>
+        <path d="M12 40h40a20 20 0 0 1-40 0z" fill="url(#lg)"/>
+        <path d="M18 36h28" stroke="#0E0B09" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="32" cy="24" r="6.5" fill="none" stroke="url(#lg)" stroke-width="2.6"/>
+        <path d="M32 14v-3M24 17l-2-2M40 17l2-2" stroke="url(#lg)" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">الطبلية</span>
+        <span class="brand-sub">مطبخ مصري على الفحم</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <a href="#menu">المنيو</a>
+      <a href="#about">عن المطعم</a>
+      <a href="#gallery">صور الأطباق</a>
+      <a href="#reserve">احجز طاولة</a>
+      <a href="#location">الموقع والمواعيد</a>
+    </nav>
+
+    <div class="header-cta">
+      <a href="tel:+201000000000" class="btn btn-ghost btn-sm" aria-label="اتصل بينا">
+        <svg aria-hidden="true"><use href="#i-phone"/></svg>
+        0100 000 0000
+      </a>
+      <a href="#reserve" class="btn btn-primary btn-sm">احجز طاولة</a>
+      <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="#menu">المنيو</a>
+  <a href="#about">عن المطعم</a>
+  <a href="#gallery">صور الأطباق</a>
+  <a href="#reserve">احجز طاولة</a>
+  <a href="#location">الموقع والمواعيد</a>
+  <a href="#reserve" class="btn btn-primary">احجز طاولة دلوقتي</a>
+</div>
+
+<main id="top">
+<!-- ===== الهيرو ===== -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="kicker">مطعم مصري · مشويات على الفحم</span>
+      <h1>أكل بيتي على أصوله،<br>من قلب <em>الطبلية</em></h1>
+      <p class="hero-lead">
+        مشويات على الفحم، طواجن على نار هادية، وحلويات بحليب بلدي.
+        نفس وصفات البيت اللي اتعلمناها في المطبخ، بنعملها كل يوم بمكونات طازة.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">
+          شوف المنيو
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        </a>
+        <a href="#reserve" class="btn btn-ghost">
+          <svg aria-hidden="true"><use href="#i-calendar"/></svg>
+          احجز طاولة
+        </a>
+      </div>
+      <div class="hero-facts">
+        <span class="fact"><span class="stars" aria-hidden="true">★★★★★</span> 4.8 من 5 · 234 تقييم</span>
+        <span class="fact"><svg aria-hidden="true"><use href="#i-clock"/></svg> فاتحين لحد 2 بعد نص الليل</span>
+        <span class="fact"><svg aria-hidden="true"><use href="#i-truck"/></svg> توصيل خلال 30 دقيقة</span>
+      </div>
+      <div class="hero-scroll"><span class="bar"></span> منيو كامل بالأسعار تحت</div>
+    </div>
+
+    <div class="hero-art">
+      <div class="art-frame">
+        <img src="assets/img/hero-mashawi.jpg" alt="طبق مشاوي مشكلة على الفحم: كباب وكفتة وريش ضاني مع خضار مشوي" width="1200" height="960" fetchpriority="high">
+      </div>
+      <div class="art-badge tl">
+        <b>مشاوي على الفحم</b>
+        <span>بتتعمل على الطلب، مش جاهزة</span>
+      </div>
+      <div class="art-badge br">
+        <b>طبلية العيلة</b>
+        <span>بتكفي 4 أفراد · 950 ج.م</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== شريط المميزات ===== -->
+<div class="strip">
+  <div class="wrap strip-grid">
+    <div class="strip-item">
+      <svg aria-hidden="true"><use href="#i-flame"/></svg>
+      <div><b>فحم بلدي</b><span>طعم الدخان الأصلي</span></div>
+    </div>
+    <div class="strip-item">
+      <svg aria-hidden="true"><use href="#i-leaf"/></svg>
+      <div><b>مكونات طازة يوميًا</b><span>من السوق كل الصبح</span></div>
+    </div>
+    <div class="strip-item">
+      <svg aria-hidden="true"><use href="#i-users"/></svg>
+      <div><b>جلسات عائلية</b><span>طرابيزات لحد 10 أفراد</span></div>
+    </div>
+    <div class="strip-item">
+      <svg aria-hidden="true"><use href="#i-truck"/></svg>
+      <div><b>دليفري</b><span>المعادي ودار السلام</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== المنيو ===== -->
+<section class="section menu-section" id="menu">
+  <div class="wrap">
+    <div class="menu-top">
+      <div class="section-head">
+        <span class="kicker">المنيو</span>
+        <h2>كل حاجة على <em>الطبلية</em></h2>
+        <div class="rule"></div>
+        <p>أربع أقسام، أسعار واضحة، ومكونات مكتوبة. أي طبق مش على المزاج؟ قولنا واحنا نعملها على مزاجك.</p>
+      </div>
+      <div class="menu-note">
+        <svg aria-hidden="true"><use href="#i-info"/></svg>
+        الأسعار بالجنيه المصري وتشمل ضريبة القيمة المضافة
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="أقسام المنيو">
+      <button class="tab" role="tab" id="tab-mez" aria-controls="panel-mez" aria-selected="true">مقبلات</button>
+      <button class="tab" role="tab" id="tab-grill" aria-controls="panel-grill" aria-selected="false" tabindex="-1">مشويات</button>
+      <button class="tab" role="tab" id="tab-baladi" aria-controls="panel-baladi" aria-selected="false" tabindex="-1">أكلات شعبية</button>
+      <button class="tab" role="tab" id="tab-sweet" aria-controls="panel-sweet" aria-selected="false" tabindex="-1">حلويات</button>
+    </div>
+
+    <div class="menu-panel active" id="panel-mez" role="tabpanel" aria-labelledby="tab-mez">
+      <figure class="menu-banner">
+        <img src="assets/img/b-mez.jpg" alt="مقبلات على الطبلية" loading="lazy" width="1400" height="600">
+        <figcaption>مقبلات على الطبلية</figcaption>
+      </figure>
+      <div class="menu-grid">
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">طحينة بلدي</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">35 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">طحينة سمسم مضروبة بالليمون والثوم، بتتقدم مع عيش بلدي سخن من الفرن.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-flame"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">بابا غنوج مشوي</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">45 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">باذنجان مشوي على الفحم لحد ما يدوب، متبّل بالزيت والكمون والليمون.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span><span class="tag">على الفحم</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-leaf"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">سلطة بلدي</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">40 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">طماطم وخيار وفلفل أخضر وبصل، بتتبيلة الليمون والزيت، مقطّعة صغير زي البيت.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">حمص باللحمة</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">95 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">حمص بالطحينة وعليه قطع لحمة مفرومة محمرة بالسمنة البلدي، بيتقدم سخن في طبق فخار.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">سمبوسك جبنة <small>4 قطع</small></h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">60 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">عجينة رقيقة مقرمشة محشية جبنة رومي وموتزاريلا، بتتقلي على الطلب.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-grill" role="tabpanel" aria-labelledby="tab-grill" hidden>
+      <figure class="menu-banner">
+        <img src="assets/img/b-grill.jpg" alt="مشاوي على الفحم" loading="lazy" width="1400" height="600">
+        <figcaption>مشاوي على الفحم</figcaption>
+      </figure>
+      <div class="menu-grid">
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-skewer"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">كباب وكفتة مشكل</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">380 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">أربع أسياخ كباب وكفتة على الفحم، مع أرز بالشعرية أو عيش بلدي وسلطة وطحينة.</p>
+            <div class="dish-tags"><span class="tag">الأكثر طلبًا</span><span class="tag">على الفحم</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-skewer"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">شيش طاووق</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">300 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">صدور فراخ متبّلة بالزبادي والليمون والبابريكا ليلة كاملة، مشوية على الفحم.</p>
+            <div class="dish-tags"><span class="tag">على الفحم</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-flame"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">ريش ضاني</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">460 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">ريش ضاني طرية متبّلة بالتوابل، بتتشوى على نار هادية وبتتقدم مع طحينة وخبز.</p>
+            <div class="dish-tags"><span class="tag">اختيار الشيف</span><span class="tag">على الفحم</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-flame"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">نص فرخة مشوية</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">240 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">نص فرخة بلدي متبّلة ومشوية على الفحم، مع أرز بالشعرية وسلطة خضرا.</p>
+            <div class="dish-tags"><span class="tag">على الفحم</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-pot"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">حمام محشي</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">280 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">حمام بلدي محشي أرز بالكبد والقوانص، بيتشوى على الفحم ويجي في طبق فخار.</p>
+            <div class="dish-tags"><span class="tag">تحتاج 30 دقيقة</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-baladi" role="tabpanel" aria-labelledby="tab-baladi" hidden>
+      <figure class="menu-banner">
+        <img src="assets/img/b-baladi.jpg" alt="أكلات بيتي" loading="lazy" width="1400" height="600">
+        <figcaption>أكلات بيتي</figcaption>
+      </figure>
+      <div class="menu-grid">
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">كشري</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">75 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">أرز وعدس ومكرونة وصلصة طماطم وبصل مقرمش، مع دقة الكشري على الجنب.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span><span class="tag">الأكثر طلبًا</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-pot"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">ملوخية بالفراخ</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">130 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">ملوخية خضرا بالسمنة البلدي والثوم، مع ربع فرخة وأرز مصري أبيض.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">فتة لحمة</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">220 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">أرز وعيش محمص وقطع لحمة ضاني، مغطاة بصلصة الطماطم والثوم بالخل.</p>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-leaf"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">محشي كرنب <small>6 قطع</small></h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">110 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">ورق كرنب محشي أرز بالخلطة، مسلوق في مرقة الطماطم لحد ما يشرب طعمها.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-pot"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">طاجن بطاطس باللحمة</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">195 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">بطاطس ولحمة في طاجن فخار على نار هادية، مع صلصة طماطم وفلفل أخضر.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-sweet" role="tabpanel" aria-labelledby="tab-sweet" hidden>
+      <figure class="menu-banner">
+        <img src="assets/img/b-sweet.jpg" alt="حلويات شرقية" loading="lazy" width="1400" height="600">
+        <figcaption>حلويات شرقية</figcaption>
+      </figure>
+      <div class="menu-grid">
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-cake"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">أم علي</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">85 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">عجين مقرمش باللبن والمكسرات، بتتخرج من الفرن على الطلب وبتبقى سخنة.</p>
+            <div class="dish-tags"><span class="tag">الأكثر طلبًا</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-cake"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">كنافة بالمكسرات</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">95 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">كنافة ناعمة محشية بندق ولوز، مسقية بالشربات الدافئ.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-cake"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">بسبوسة بالقشطة</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">70 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">بسبوسة بالسميد محشية قشطة، مسقية بالشربات ومرشوشة جوز هند.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-bowl"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">رز بلبن</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">55 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">رز بلبن باللبن الطازة والقشطة، بيتقدم بارد وعليه قرقة.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span></div>
+          </div>
+        </article>
+        <article class="dish">
+          <span class="dish-icon"><svg aria-hidden="true"><use href="#i-cup"/></svg></span>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3 class="dish-name">مهلبية بالفستق</h3>
+              <span class="dish-lead"></span>
+              <span class="dish-price">65 <span>ج.م</span></span>
+            </div>
+            <p class="dish-desc">مهلبية ناعمة بالحليب مغطاة بالفستق الحلبي، وبتتقدم في كوب.</p>
+            <div class="dish-tags"><span class="tag veg">نباتي</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="menu-foot">
+      <p>المنيو بيتغير حسب الموسم. لو عندك حساسية من مكوّن معين، قولها للمسؤول قبل الطلب واحنا نرتب لك البديل.</p>
+      <a href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>
+        اطلب على واتساب
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== عن المطعم ===== -->
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="about-art reveal">
+      <img src="assets/img/about-interior.jpg" alt="صالة مطعم الطبلية: طاولات خشب وإضاءة دافية" width="1200" height="900" loading="lazy">
+    </div>
+    <div class="about-copy reveal">
+      <span class="kicker">عن المطعم</span>
+      <h2 style="font-size:clamp(29px,3.6vw,42px);margin-bottom:14px">بدأنا بطبلية في البيت، وكملنا <em style="font-style:normal;color:var(--copper-2)">بنفس الوصفة</em></h2>
+      <div class="rule"></div>
+      <p>
+        المطعم فتح سنة <strong>2005</strong> في شقة صغيرة في المعادي، بطباخة واحدة وطبلية خشب.
+        الحاجة سنية كانت بتشوي على الفحم في البلكونة، والجيران بقوا يطلبوا من الشباك قبل ما نعلّق لافتة.
+      </p>
+      <p>
+        بعد 20 سنة، نفس الوصفات لسه بتتعمل بنفس الطريقة: لحمة بتتبّل ليلة كاملة،
+        ملوخية بتتقطع بالسكينة مش بالخلاط، وحلويات بحليب بلدي. اللي اتغير بس عدد الطرابيزات.
+      </p>
+      <p>
+        عندنا <strong>60 مقعد</strong>، قاعة عائلية، وتراس مفتوح في الشتا.
+        وبنرتّب عزومات وأفراح صغيرة بمنيو مخصص لو كلّمنا قبلها بيومين.
+      </p>
+      <blockquote class="about-quote">«اللي بيدخل مطعمنا لازم يحس إنه قاعد في بيت حد يعرفه.»<br><span style="font-family:var(--font-body);font-size:13px;color:var(--muted);font-weight:600">— الحاجة سنية، مؤسسة المطعم</span></blockquote>
+      <div class="about-stats">
+        <div class="stat"><b>2005</b><span>سنة الافتتاح</span></div>
+        <div class="stat"><b>60</b><span>مقعد داخلي وتراس</span></div>
+        <div class="stat"><b>4.8</b><span>تقييم جوجل من 234 مراجعة</span></div>
+        <div class="stat"><b>30 دقيقة</b><span>متوسط وقت التوصيل</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صور الأطباق ===== -->
+<section class="section gallery-section" id="gallery">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="kicker">صور الأطباق</span>
+      <h2>من المطبخ <em>للطبلية</em></h2>
+      <div class="rule"></div>
+      <p>أطباقنا زي ما بتوصل على الطاولة: سخنة، مظبوطة، ومقدّمة على طبلية خشب.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot reveal">
+        <img src="assets/img/g-mashawi.jpg" alt="مشاوي مشكلة على الفحم: كباب وكفتة وخضار" loading="lazy" width="900" height="900">
+        <figcaption><span>مشاوي مشكلة</span></figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/img/g-reesh.jpg" alt="ريش ضاني مشوية مع صوص" loading="lazy" width="900" height="900">
+        <figcaption><span>ريش ضاني</span></figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/img/g-mezze.jpg" alt="مقبلات وحمص وبابا غنوج على الطبلية" loading="lazy" width="900" height="900">
+        <figcaption><span>مقبلات وحمص</span></figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/img/g-koshary.jpg" alt="طبق كشري بالصلصة والبصل المقرمش" loading="lazy" width="900" height="900">
+        <figcaption><span>كشري بالدقة</span></figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/img/g-salata.jpg" alt="طبق سلطة بلدي طازة" loading="lazy" width="900" height="900">
+        <figcaption><span>سلطة بلدي</span></figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/img/g-rozb-laban.jpg" alt="طبق رز بلبن بالقشطة" loading="lazy" width="900" height="900">
+        <figcaption><span>رز بلبن</span></figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/img/g-konafa.jpg" alt="طبق كنافة بالمكسرات" loading="lazy" width="900" height="900">
+        <figcaption><span>كنافة بالمكسرات</span></figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/img/g-shai.jpg" alt="شاي بيتعمل على الفحم" loading="lazy" width="900" height="900">
+        <figcaption><span>شاي على الفحم</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== حجز طاولة ===== -->
+<section class="section" id="reserve">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">حجز طاولة</span>
+      <h2>احجز <em>طرابيزتك</em> قبل ما تجي</h2>
+      <div class="rule"></div>
+      <p>الحجز بياخد أقل من دقيقة. بنأكد الحجز بتليفون قبل الموعد بساعة، وبنحتفظ بالطاولة ربع ساعة بعد الميعاد.</p>
+    </div>
+
+    <div class="reserve-grid">
+      <div class="card">
+        <form id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="bkName">الاسم <span class="req">*</span></label>
+              <input type="text" id="bkName" name="name" placeholder="اكتب اسمك زي ما تحب ننده عليك" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="bkPhone">رقم الموبايل <span class="req">*</span></label>
+              <input type="tel" id="bkPhone" name="phone" placeholder="01xxxxxxxxx" inputmode="numeric" autocomplete="tel" required>
+              <span class="hint">11 رقم، بنستخدمه للتأكيد بس</span>
+            </div>
+            <div class="field">
+              <label for="bkGuests">عدد الأفراد <span class="req">*</span></label>
+              <select id="bkGuests" name="guests" required>
+                <option value="" disabled selected>اختار العدد</option>
+                <option value="1">فرد واحد</option>
+                <option value="2">2 أفراد</option>
+                <option value="3">3 أفراد</option>
+                <option value="4">4 أفراد</option>
+                <option value="5">5 أفراد</option>
+                <option value="6">6 أفراد</option>
+                <option value="7">7 أفراد</option>
+                <option value="8">8 أفراد</option>
+                <option value="9">9 أفراد</option>
+                <option value="10">10 أفراد</option>
+                <option value="more">أكثر من 10 (مناسبة)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="bkDate">التاريخ <span class="req">*</span></label>
+              <select id="bkDate" name="date" required>
+                <option value="" disabled selected>اختار اليوم</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="bkTime">الوقت <span class="req">*</span></label>
+              <select id="bkTime" name="time" required>
+                <option value="" disabled selected>اختار الوقت</option>
+                <option>12:00 ظهرًا</option>
+                <option>1:00 بعد الظهر</option>
+                <option>2:00 بعد الظهر</option>
+                <option>3:00 عصرًا</option>
+                <option>4:00 عصرًا</option>
+                <option>5:00 مساءً</option>
+                <option>6:00 مساءً</option>
+                <option>7:00 مساءً</option>
+                <option>8:00 مساءً</option>
+                <option>9:00 مساءً</option>
+                <option>10:00 مساءً</option>
+                <option>11:00 مساءً</option>
+                <option>12:00 منتصف الليل</option>
+                <option>1:00 بعد منتصف الليل</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="bkNote">ملاحظات (اختياري)</label>
+              <input type="text" id="bkNote" name="note" placeholder="مثال: طاولة على التراس، عيد ميلاد، كرسي أطفال">
+            </div>
+          </div>
+
+          <div class="form-error" id="formError" role="alert"></div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+              <svg aria-hidden="true"><use href="#i-check"/></svg>
+              أكد الحجز
+            </button>
+            <a href="#" class="btn btn-wa" id="waBooking">
+              <svg aria-hidden="true"><use href="#i-wa"/></svg>
+              ابعت على واتساب
+            </a>
+          </div>
+
+          <div class="form-note">
+            <svg aria-hidden="true"><use href="#i-info"/></svg>
+            <span>الموقع ده نسخة تجريبية، فالحجز مش بيتسجل في أي نظام ومش بيتبعت لحد. في النسخة الحقيقية بيتبعت للمطعم على واتساب أو إيميل فورًا.</span>
+          </div>
+        </form>
+
+        <div class="booking-success" id="bookingSuccess" aria-live="polite">
+          <div class="ok"><svg aria-hidden="true"><use href="#i-check"/></svg></div>
+          <h3>طلب الحجز اتسجل</h3>
+          <p>شكرًا <b id="okName">—</b>، دي تفاصيل طلبك. في النسخة الحقيقية المطعم بيتأكد منك بتليفون قبل الموعد بساعة.</p>
+          <div class="booking-recap">
+            <div>الاسم<b id="okNameCell">—</b></div>
+            <div>الموبايل<b id="okPhone">—</b></div>
+            <div>عدد الأفراد<b id="okGuests">—</b></div>
+            <div>التاريخ<b id="okDate">—</b></div>
+            <div>الوقت<b id="okTime">—</b></div>
+            <div>ملاحظات<b id="okNote">—</b></div>
+          </div>
+          <a href="#" class="btn btn-wa btn-sm" id="waBookingOk">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>
+            ابعت التفاصيل على واتساب
+          </a>
+          <p class="demo-flag">تنبيه: نسخة تجريبية، الرقم اللي في الصفحة رقم وهمي.</p>
+        </div>
+      </div>
+
+      <aside class="reserve-side">
+        <div class="info-card">
+          <h3><svg aria-hidden="true"><use href="#i-clock"/></svg> مواعيد العمل</h3>
+          <div class="hours-list">
+            <div class="hours-row"><span>السبت – الخميس</span><b>12 الظهر – 2 صباحًا</b></div>
+            <div class="hours-row"><span>الجمعة</span><b>1 الظهر – 2 صباحًا</b></div>
+            <div class="hours-row"><span>المطبخ بيقفل</span><b>1:30 صباحًا</b></div>
+            <div class="hours-row"><span>رمضان</span><b>من الإفطار لـ 3 صباحًا</b></div>
+          </div>
+        </div>
+        <div class="info-card">
+          <h3><svg aria-hidden="true"><use href="#i-users"/></svg> قبل ما تحجز، اعرف</h3>
+          <ul>
+            <li>الطاولة بتتحفظ ربع ساعة بعد الميعاد، بعدها بتتاح لغيرك.</li>
+            <li>أكثر من 10 أفراد أو مناسبة؟ كلّمنا وبنرتب القاعة العائلية.</li>
+            <li>الأطفال مرحّب بيهم، وفي كراسي أطفال.</li>
+            <li>التراس مفتوح من أكتوبر لـ أبريل، والحجز عليه حسب الجو.</li>
+          </ul>
+        </div>
+        <div class="info-card" style="display:flex;gap:12px;align-items:center">
+          <span class="ic" style="width:44px;height:44px;flex:none;border-radius:13px;display:grid;place-items:center;background:rgba(199,123,60,.12);border:1px solid var(--line);color:var(--copper-2)"><svg style="width:20px;height:20px" aria-hidden="true"><use href="#i-phone"/></svg></span>
+          <div>
+            <b style="display:block;font-size:14px;color:var(--cream)">أسرع من الفورم؟ كلّمنا</b>
+            <a href="tel:+201000000000" style="font-size:15px;font-weight:800;color:var(--copper-2)" dir="ltr">0100 000 0000</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== الموقع والمواعيد ===== -->
+<section class="section location-section" id="location">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">الموقع والمواعيد</span>
+      <h2>تلاقينا في <em>المعادي</em></h2>
+      <div class="rule"></div>
+      <p>في شارع 9، على ناصية شارع 12، والدخلة من الجنب فيها باركنج.</p>
+    </div>
+
+    <div class="location-grid">
+      <div class="map-card reveal">
+        <svg viewBox="0 0 600 400" role="img" aria-label="خريطة توضيحية لموقع المطعم في شارع 9 بالمعادي">
+          <defs>
+            <linearGradient id="mapbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161009"/><stop offset="1" stop-color="#0c0906"/></linearGradient>
+            <radialGradient id="pinglow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#C77B3C" stop-opacity=".55"/><stop offset="1" stop-color="#C77B3C" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="600" height="400" fill="url(#mapbg)"/>
+          <g fill="#1c140e" stroke="#2a1e15" stroke-width="1">
+            <rect x="24" y="28" width="120" height="86" rx="6"/><rect x="180" y="28" width="96" height="86" rx="6"/>
+            <rect x="312" y="28" width="120" height="86" rx="6"/><rect x="466" y="28" width="110" height="86" rx="6"/>
+            <rect x="24" y="150" width="120" height="92" rx="6"/><rect x="180" y="150" width="96" height="92" rx="6"/>
+            <rect x="312" y="150" width="120" height="92" rx="6"/><rect x="466" y="150" width="110" height="92" rx="6"/>
+            <rect x="24" y="278" width="120" height="94" rx="6"/><rect x="180" y="278" width="96" height="94" rx="6"/>
+            <rect x="312" y="278" width="120" height="94" rx="6"/><rect x="466" y="278" width="110" height="94" rx="6"/>
+          </g>
+          <g stroke="#3b2a1d" stroke-width="26" stroke-linecap="square">
+            <path d="M160 0 V400"/><path d="M292 0 V400"/><path d="M448 0 V400"/>
+            <path d="M0 128 H600"/><path d="M0 256 H600"/>
+          </g>
+          <g stroke="#6a4a2c" stroke-width="2" opacity=".8" stroke-dasharray="10 12">
+            <path d="M160 0 V400"/><path d="M292 0 V400"/><path d="M448 0 V400"/>
+            <path d="M0 128 H600"/><path d="M0 256 H600"/>
+          </g>
+          <text x="176" y="70" fill="#7a6247" font-family="Cairo, sans-serif" font-size="13" transform="rotate(90 176 70)">شارع 9</text>
+          <text x="330" y="70" fill="#7a6247" font-family="Cairo, sans-serif" font-size="13" transform="rotate(90 330 70)">شارع 12</text>
+          <text x="330" y="248" fill="#7a6247" font-family="Cairo, sans-serif" font-size="13">شارع 10</text>
+          <circle cx="292" cy="256" r="72" fill="url(#pinglow)"/>
+          <circle cx="292" cy="256" r="30" fill="none" stroke="#C77B3C" stroke-width="1.4" opacity=".55"/>
+          <circle cx="292" cy="256" r="16" fill="none" stroke="#C77B3C" stroke-width="1" opacity=".35"/>
+          <g>
+            <path d="M292 218c-11 0-20 9-20 20 0 14 20 30 20 30s20-16 20-30c0-11-9-20-20-20z" fill="#E4A264" stroke="#8A4E1F" stroke-width="2"/>
+            <circle cx="292" cy="238" r="7" fill="#0E0B09"/>
+          </g>
+          <g fill="#5d4630" font-family="Cairo, sans-serif" font-size="11">
+            <text x="40" y="120">عمارات سكنية</text><text x="196" y="200">باركنج</text><text x="330" y="196">مول صغير</text>
+            <text x="480" y="330">محطة مترو</text>
+          </g>
+        </svg>
+        <div class="map-pin-label">
+          <div>شارع 9، المعادي، القاهرة <span>خريطة توضيحية — العنوان تجريبي</span></div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="contact-list">
+          <div class="contact-item">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <div>
+              <b>العنوان <span class="badge-demo">ديمو</span></b>
+              <p>27 شارع 9، تقاطع شارع 12، المعادي، القاهرة.<br>الدور الأرضي، الدخلة من الجنب فيها باركنج.</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
+            <div>
+              <b>المواعيد</b>
+              <p>السبت – الخميس: 12 الظهر – 2 صباحًا<br>الجمعة: 1 الظهر – 2 صباحًا · المطبخ بيقفل 1:30</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <div>
+              <b>تليفون وواتساب <span class="badge-demo">ديمو</span></b>
+              <p><a href="tel:+201000000000" dir="ltr" style="display:inline-block">0100 000 0000</a> · الحجز والتوصيل على نفس الرقم</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-truck"/></svg></span>
+            <div>
+              <b>مناطق التوصيل</b>
+              <p>المعادي، دار السلام، وحدايق المعادي · أقل أوردر 150 ج.م · التوصيل 25 ج.م</p>
+            </div>
+          </div>
+        </div>
+        <div class="location-actions">
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9+9+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-pin"/></svg>
+            الاتجاهات على الخريطة
+          </a>
+          <a class="btn btn-ghost" href="https://wa.me/201000000000" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>
+            كلّمنا على واتساب
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== الفوتر ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="مطعم الطبلية">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="none" stroke="#C77B3C" stroke-width="1.4" opacity=".7"/>
+            <path d="M12 40h40a20 20 0 0 1-40 0z" fill="#C77B3C"/>
+            <path d="M18 36h28" stroke="#0E0B09" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="32" cy="24" r="6.5" fill="none" stroke="#E4A264" stroke-width="2.6"/>
+            <path d="M32 14v-3M24 17l-2-2M40 17l2-2" stroke="#E4A264" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text"><span class="brand-name">الطبلية</span><span class="brand-sub">مطبخ مصري على الفحم</span></span>
+        </a>
+        <p>مشويات على الفحم وأكل بيتي مصري، من 2005 في المعادي. أكل بيتي على أصوله، بنفس وصفة الحاجة سنية.</p>
+        <div class="socials">
+          <a href="https://wa.me/201000000000" aria-label="واتساب" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+          <a href="tel:+201000000000" aria-label="اتصل بالمطعم"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%D8%B4%D8%A7%D8%B1%D8%B9+9+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A+%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener" aria-label="الموقع على الخريطة"><svg aria-hidden="true"><use href="#i-pin"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>الصفحات</h4>
+        <a href="#menu">المنيو</a>
+        <a href="#about">عن المطعم</a>
+        <a href="#gallery">صور الأطباق</a>
+        <a href="#reserve">حجز طاولة</a>
+        <a href="#location">الموقع والمواعيد</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>الأقسام</h4>
+        <a href="#menu">مقبلات</a>
+        <a href="#menu">مشويات</a>
+        <a href="#menu">أكلات شعبية</a>
+        <a href="#menu">حلويات</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>تواصل</h4>
+        <li dir="ltr" style="text-align:right">0100 000 0000</li>
+        <li>27 شارع 9، المعادي، القاهرة</li>
+        <li>كل يوم من 12 الظهر لـ 2 صباحًا</li>
+        <a href="https://wa.me/201000000000" target="_blank" rel="noopener">اطلب على واتساب</a>
+      </div>
+    </div>
+
+    <div class="demo-disclaimer">
+      <b>ملاحظة:</b> الصفحة دي نموذج عمل (ديمو) لموقع مطعم. اسم «الطبلية» ورقم التليفون والعنوان والأسعار والتقييمات كلها تجريبية ومش بتخص مطعم حقيقي، وفورم الحجز مش بيبعت بيانات لأي مكان.
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> مطعم الطبلية — نسخة تجريبية للعرض.</span>
+      <span class="credit">تصميم وتطوير: <a href="https://ah890364-cloud.github.io/ahmed-hany/" target="_blank" rel="noopener">الفرسان</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%81%D9%8A%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B7%D8%A8%D9%84%D9%8A%D8%A9" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
+  <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  <span class="label">احجز على واتساب</span>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
