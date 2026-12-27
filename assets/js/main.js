@@ -243,3 +243,139 @@
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();
+
+/* ================= طلب سريع على واتساب (سلة) ================= */
+(function () {
+  'use strict';
+  var WA = '201000000000';
+  var KEY = 'tabliya-cart-v1';
+  var MIN_ORDER = 150;
+
+  var cart = {};
+  try { cart = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { cart = {}; }
+
+  var barMeta = document.getElementById('abMeta');
+  var barCount = document.getElementById('abCount');
+  var sheet = document.getElementById('cart');
+  var listEl = document.getElementById('cartList');
+  var totalEl = document.getElementById('cartTotal');
+  var sendEl = document.getElementById('cartSend');
+  var hintEl = document.getElementById('cartHint');
+  if (!sheet) return;
+
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} }
+  function items() { return Object.keys(cart).map(function (k) { return cart[k]; }); }
+  function total() { return items().reduce(function (s, i) { return s + i.price * i.qty; }, 0); }
+  function count() { return items().reduce(function (s, i) { return s + i.qty; }, 0); }
+  function money(n) { return n + ' ج.م'; }
+
+  function renderBar() {
+    var n = count();
+    if (n) {
+      barCount.hidden = false;
+      barCount.textContent = n;
+      barMeta.textContent = (n === 1 ? 'صنف واحد' : n + ' أصناف') + ' · ' + money(total());
+    } else {
+      barCount.hidden = true;
+      barMeta.textContent = 'اختار من المنيو وأضف طلبك';
+    }
+  }
+
+  function renderCart() {
+    var rows = items();
+    if (!rows.length) {
+      listEl.innerHTML = '<p class="cart-empty">السلة فاضية. دوس + جنب أي طبق في المنيو وهو هيظهر هنا.</p>';
+    } else {
+      listEl.innerHTML = rows.map(function (i) {
+        return '<div class="cart-item" data-name="' + i.name + '">' +
+            '<div class="ci-name">' + i.name + '<span class="ci-price">' + money(i.price) + ' × ' + i.qty + ' = ' + money(i.price * i.qty) + '</span></div>' +
+            '<div class="qty">' +
+              '<button type="button" data-act="minus" aria-label="أنقص ' + i.name + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>' +
+              '<b>' + i.qty + '</b>' +
+              '<button type="button" data-act="plus" aria-label="زود ' + i.name + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>' +
+            '</div></div>';
+      }).join('');
+    }
+
+    var t = total();
+    totalEl.textContent = money(t);
+    if (!rows.length) {
+      hintEl.textContent = 'أقل قيمة أوردر للتوصيل ' + money(MIN_ORDER) + '.';
+    } else if (t < MIN_ORDER) {
+      hintEl.textContent = 'أقل قيمة أوردر للتوصيل ' + money(MIN_ORDER) + ' — ناقصك ' + money(MIN_ORDER - t) + '.';
+    } else {
+      hintEl.textContent = 'التوصيل 25 ج.م جوه المعادي.';
+    }
+
+    if (rows.length) {
+      var lines = ['السلام عليكم، عايز أطلب من مطعم الطبلية:'];
+      rows.forEach(function (i) { lines.push('- ' + i.name + ' × ' + i.qty + ' = ' + money(i.price * i.qty)); });
+      lines.push('', 'الإجمالي: ' + money(t));
+      sendEl.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(lines.join('\n'));
+      sendEl.removeAttribute('aria-disabled');
+    } else {
+      sendEl.href = 'https://wa.me/' + WA;
+      sendEl.setAttribute('aria-disabled', 'true');
+    }
+  }
+
+  function addItem(name, price) {
+    if (!cart[name]) cart[name] = { name: name, price: price, qty: 0 };
+    cart[name].qty += 1;
+    save(); renderBar(); renderCart();
+  }
+  function changeQty(name, d) {
+    if (!cart[name]) return;
+    cart[name].qty += d;
+    if (cart[name].qty <= 0) delete cart[name];
+    save(); renderBar(); renderCart();
+  }
+  function openCart() { renderCart(); sheet.hidden = false; document.body.style.overflow = 'hidden'; }
+  function closeCart() { sheet.hidden = true; document.body.style.overflow = ''; }
+
+  document.addEventListener('click', function (e) {
+    var addBtn = e.target.closest('.dish-add');
+    if (addBtn) {
+      addItem(addBtn.getAttribute('data-name'), parseInt(addBtn.getAttribute('data-price'), 10) || 0);
+      addBtn.classList.add('done');
+      setTimeout(function () { addBtn.classList.remove('done'); }, 650);
+      return;
+    }
+    if (e.target.closest('#abOrder') || e.target.closest('[data-open-cart]')) { openCart(); return; }
+    if (e.target.closest('[data-cart-close]')) { closeCart(); return; }
+    if (e.target.closest('#cartClear')) { cart = {}; save(); renderBar(); renderCart(); return; }
+    var q = e.target.closest('[data-act]');
+    if (q) {
+      var row = q.closest('.cart-item');
+      if (row) changeQty(row.getAttribute('data-name'), q.getAttribute('data-act') === 'plus' ? 1 : -1);
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !sheet.hidden) closeCart();
+  });
+
+  /* خريطة جوجل: بتتحمّل بس لما المستخدم يضغط، عشان الصفحة تفضل سريعة */
+  var loadMap = document.getElementById('loadMap');
+  if (loadMap) {
+    loadMap.addEventListener('click', function () {
+      var poster = document.getElementById('mapPoster');
+      var frame = document.createElement('iframe');
+      frame.src = 'https://maps.google.com/maps?q=' + encodeURIComponent('شارع 9 المعادي القاهرة') + '&z=15&hl=ar&output=embed';
+      frame.title = 'خريطة موقع مطعم الطبلية على جوجل مابس';
+      frame.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
+      frame.setAttribute('allowfullscreen', '');
+      frame.addEventListener('load', function () {
+        var lbl = poster.parentNode.querySelector('.map-pin-label');
+        if (lbl) { lbl.style.display = 'none'; }
+      });
+      poster.innerHTML = '';
+      poster.appendChild(frame);
+      loadMap.disabled = true;
+      loadMap.setAttribute('aria-hidden', 'true');
+    });
+  }
+
+  renderBar();
+  renderCart();
+})();
